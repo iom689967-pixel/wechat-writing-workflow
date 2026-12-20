@@ -1,0 +1,28 @@
+{
+  "name": "wechat-writing-workflow",
+  "version": "1.0.0",
+  "description": "微信公众号 7 步 AI 协同写作工作流 Skill（含正负双轨文风审校与腾讯朱雀自动检测闭环）",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "login": "node scripts/zhuque-detect.js --login",
+    "detect": "node scripts/zhuque-detect.js --headed",
+    "help": "node scripts/zhuque-detect.js --help"
+  },
+  "keywords": [
+    "agent-skill",
+    "wechat",
+    "writing-workflow",
+    "anti-ai-writing",
+    "claude-code",
+    "antigravity",
+    "cursor",
+    "zhuque"
+  ],
+  "dependencies": {
+    "playwright-core": "^1.49.0"
+  }
+}

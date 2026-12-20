@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local Chrome profile & sensitive runtime artifacts
+.zhuque-chrome-profile/
+*.report.json
+zhuque-report*.json
+
+# Personal writing workspace (do not commit personal drafts or samples)
+articles/
+samples/
+*.log
